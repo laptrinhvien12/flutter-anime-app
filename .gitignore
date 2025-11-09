@@ -1,0 +1,31 @@
+# Flutter/Dart
+.build/
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.vscode/
+.idea/
+*.iml
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+*.xcworkspace
+*.xcuserstate
+
+# Android
+android/.gradle/
+android/app/build/
+**/build/
+
+# macOS
+macos/Flutter/ephemeral/
+
+# Others
+*.log
+*.tmp
+.DS_Store
